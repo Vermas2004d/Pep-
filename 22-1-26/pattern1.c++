@@ -10,7 +10,11 @@ using namespace std;
  * * *
  * * * *
  * * * * *
+ 
 */
+
+//i am using the outer loop for the rows and inner loop for the columns
+//so handle the problems accordingly..
 
 
 int main(){

@@ -25,7 +25,7 @@ int main(){
     //before modifying
     cout << "Before modifying the set"<<endl;
     for(auto it : st){
-        cout << it<< " ";
+        cout << it<< " ";    
     }
 
     cout << endl;
